@@ -1,0 +1,25 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout>
+  <section class="flex min-h-[70vh] items-center justify-center border-t border-cyan-400/20 px-6 py-24">
+    <div class="w-full max-w-3xl border border-cyan-400/30 bg-slate-950 p-8 text-center md:p-14">
+      <p class="mb-4 tracking-[0.3em] text-cyan-400" data-reveal>03 / CONTACT</p>
+      <h1 class="text-4xl font-black md:text-6xl" data-reveal>
+        THANK <span class="text-yellow-400">YOU!</span>
+      </h1>
+      <div class="mx-auto my-7 h-1 w-24 bg-yellow-400" data-reveal></div>
+      <p class="mx-auto max-w-xl leading-relaxed text-slate-400" data-reveal>
+        Your message was sent. I will get back to you soon.
+      </p>
+      <a
+        href="/"
+        class="mt-10 inline-block bg-cyan-400 px-8 py-4 font-bold text-slate-950 transition hover:bg-yellow-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400"
+        data-reveal
+      >
+        BACK TO HOME
+      </a>
+    </div>
+  </section>
+</BaseLayout>

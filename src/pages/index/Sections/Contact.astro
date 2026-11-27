@@ -17,10 +17,14 @@
             id="contact-form"
             class="mt-10 space-y-5 text-left"
             data-reveal
-            action="mailto:your-email@example.com"
-            method="post"
-            enctype="text/plain"
+            action="/api/contact"
+            method="POST"
           >
+            <div class="honeypot" aria-hidden="true">
+              <label for="contact-extra-field">Leave this field empty</label>
+              <input id="contact-extra-field" name="extra_field_c71" type="text" tabindex="-1" autocomplete="new-password" />
+            </div>
+
             <div class="grid gap-5 md:grid-cols-2">
               <div>
                 <label for="contact-name" class="mb-2 block text-sm font-bold text-slate-300">
@@ -70,7 +74,7 @@
             <div class="text-center">
               <button
                 type="submit"
-                class="bg-cyan-400 px-8 py-4 font-bold text-slate-950 transition hover:bg-yellow-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400"
+                class="cursor-pointer bg-cyan-400 px-8 py-4 font-bold text-slate-950 transition hover:bg-yellow-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400"
               >
                 SEND MESSAGE
               </button>
@@ -78,3 +82,14 @@
           </form>
         </div>
       </section>
+
+      <style>
+        .honeypot {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+      </style>
